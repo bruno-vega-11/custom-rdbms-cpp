@@ -116,7 +116,7 @@ Requisito único: [Docker Desktop](https://www.docker.com/products/docker-deskto
 
 ```bash
 git clone <url-de-este-repositorio>
-cd BD2-proyecto
+cd custom-rdbms-cpp
 docker compose up -d --build
 ```
 
