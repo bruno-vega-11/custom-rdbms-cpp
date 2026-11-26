@@ -363,13 +363,11 @@ function SpatialPlane({ data }: { data: RTreeVizResponse }) {
 // ── App ───────────────────────────────────────────────────────────────────────
 export default function App() {
   const [query, setQuery] = useState(
-    `CREATE TABLE hola FROM ("data.csv") (
+    `CREATE TABLE lugares FROM ("data.csv") (
     id int primary key incremental,
-    dni int,
-    nombre char(10),
-    edad int,
-    genero char(10),
-    altura float
+    nombre char(20),
+    rating float,
+    ubicacion point
 );`,
   );
   const [result, setResult] = useState<ParserResult | null>(null);
